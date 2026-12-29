@@ -10,6 +10,7 @@ A collection of LeetCode question solutions.
 | [0011-container-with-most-water](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0119-pascals-triangle-ii) |
@@ -52,6 +53,7 @@ A collection of LeetCode question solutions.
 | [0011-container-with-most-water](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0283-move-zeroes](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0283-move-zeroes) |
@@ -74,6 +76,7 @@ A collection of LeetCode question solutions.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -120,6 +123,7 @@ A collection of LeetCode question solutions.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0119-pascals-triangle-ii) |
@@ -204,4 +208,8 @@ A collection of LeetCode question solutions.
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
