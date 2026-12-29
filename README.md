@@ -19,6 +19,7 @@ A collection of LeetCode question solutions.
 | [0217-contains-duplicate](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0502-ipo](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0502-ipo) |
+| [0560-subarray-sum-equals-k](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0994-rotting-oranges](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
 | [3477-fruits-into-baskets-ii](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
@@ -31,6 +32,7 @@ A collection of LeetCode question solutions.
 | [0169-majority-element](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0242-valid-anagram) |
+| [0560-subarray-sum-equals-k](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 ## Math
 |  |
 | ------- |
@@ -178,4 +180,8 @@ A collection of LeetCode question solutions.
 |  |
 | ------- |
 | [3477-fruits-into-baskets-ii](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
