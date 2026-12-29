@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0283-move-zeroes) |
+| [0502-ipo](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0502-ipo) |
 ## Hash Table
 |  |
 | ------- |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
+| [0502-ipo](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0502-ipo) |
 ## String
 |  |
 | ------- |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0242-valid-anagram) |
+| [0502-ipo](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0502-ipo) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -148,4 +151,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0200-number-of-islands) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0502-ipo](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0502-ipo) |
 <!---LeetCode Topics End-->
