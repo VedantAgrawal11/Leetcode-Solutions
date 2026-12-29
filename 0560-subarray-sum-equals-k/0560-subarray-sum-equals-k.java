@@ -1,10 +1,9 @@
 class Solution {
     public int subarraySum(int[] nums, int k) {
         Map<Integer, Integer> hm = new HashMap<>();
-        int n = nums.length;
-        int [] prefix = new int[n+1];
+        int [] prefix = new int[nums.length+1];
         int count = 0;
-        for(int i = 0; i < n; i++) {
+        for(int i = 0; i < nums.length; i++) {
             prefix[i+1] = prefix[i] + nums[i];
             if(hm.containsKey(prefix[i] - k)) {
                 count += hm.get(prefix[i] - k);
@@ -15,8 +14,8 @@ class Solution {
                 hm.put(prefix[i], 1);
             }
         }
-        if(hm.containsKey(prefix[n] - k)) {
-            count += hm.get(prefix[n] - k);
+        if(hm.containsKey(prefix[nums.length] - k)) {
+            count += hm.get(prefix[nums.length] - k);
         }
         return count;
     }
