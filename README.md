@@ -24,6 +24,7 @@ A collection of LeetCode question solutions.
 | [0502-ipo](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0502-ipo) |
 | [0560-subarray-sum-equals-k](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0875-koko-eating-bananas) |
 | [0994-rotting-oranges](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
 | [3477-fruits-into-baskets-ii](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 ## Hash Table
@@ -110,6 +111,7 @@ A collection of LeetCode question solutions.
 | [0069-sqrtx](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0162-find-peak-element) |
 | [0704-binary-search](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0875-koko-eating-bananas) |
 | [3477-fruits-into-baskets-ii](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 ## Newton's Method
 |  |
