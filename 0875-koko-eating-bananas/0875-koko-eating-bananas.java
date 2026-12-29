@@ -24,6 +24,7 @@ class Solution {
         int n = piles.length;
         int i = 0;
         while(i < piles.length) {
+            if(h < 0) return false;
             int x = piles[i];
             if(x > k) { 
                 if(x % k == 0) h++;
