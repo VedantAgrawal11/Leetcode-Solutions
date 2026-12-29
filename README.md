@@ -19,6 +19,7 @@ A collection of LeetCode question solutions.
 | [0217-contains-duplicate](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0502-ipo](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0502-ipo) |
 | [0560-subarray-sum-equals-k](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0704-binary-search) |
@@ -33,6 +34,7 @@ A collection of LeetCode question solutions.
 | [0169-majority-element](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 ## Math
 |  |
@@ -129,6 +131,7 @@ A collection of LeetCode question solutions.
 | [0169-majority-element](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0502-ipo](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0502-ipo) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -138,10 +141,12 @@ A collection of LeetCode question solutions.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -167,6 +172,7 @@ A collection of LeetCode question solutions.
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0502-ipo](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0502-ipo) |
 ## Simulation
 |  |
@@ -186,4 +192,12 @@ A collection of LeetCode question solutions.
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
