@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0502-ipo](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0502-ipo) |
+| [0704-binary-search](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
 | ------- |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0069-sqrtx) |
+| [0704-binary-search](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0704-binary-search) |
 ## Newton's Method
 |  |
 | ------- |
