@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0502-ipo](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0502-ipo) |
 | [0704-binary-search](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0994-rotting-oranges](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
+| [3477-fruits-into-baskets-ii](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0069-sqrtx) |
 | [0704-binary-search](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0704-binary-search) |
+| [3477-fruits-into-baskets-ii](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 ## Newton's Method
 |  |
 | ------- |
@@ -167,4 +169,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2169-count-operations-to-obtain-zero](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/2169-count-operations-to-obtain-zero) |
+| [3477-fruits-into-baskets-ii](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
+## Segment Tree
+|  |
+| ------- |
+| [3477-fruits-into-baskets-ii](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
+## Ordered Set
+|  |
+| ------- |
+| [3477-fruits-into-baskets-ii](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 <!---LeetCode Topics End-->
