@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0502-ipo](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0502-ipo) |
 | [0704-binary-search](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0704-binary-search) |
+| [0994-rotting-oranges](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
 ## Hash Table
 |  |
 | ------- |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
 ## Union-Find
 |  |
 | ------- |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/VedantAgrawal11/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
