@@ -4,10 +4,14 @@ class Solution {
             if(piles[0]%h == 0) return piles[0]/h;
             return piles[0]/h + 1;
         }
+        int max = 0;
+        for(int i = 0; i < piles.length; i++) {
+            max = Math.max(piles[i], max);
+        }
 
         int l = 1;
         int r = (int) Math.pow(10, 9) + 1;
-        int min = Integer.MAX_VALUE;
+        int min = max;
         while(l <= r) {
             int mid = (r-l)/2 + l;
             if(valid(piles, mid, h)) {
